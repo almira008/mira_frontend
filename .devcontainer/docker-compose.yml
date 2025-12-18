@@ -1,0 +1,19 @@
+version: "3.8"
+
+name: blog_frontend
+services:
+  blog_frontend:
+    container_name: blog_frontend
+    build:
+      context: ..
+      dockerfile: .devcontainer/DockerFile
+    volumes:
+      - ..:/workspace:cached
+      - blog_frontend_next:/workspace/frontend/.next
+      - blog_frontend_node_modules:/workspace/frontend/node_modules
+    ports:
+      - "3000:3000"
+
+volumes:
+  blog_frontend_next:
+  blog_frontend_node_modules:

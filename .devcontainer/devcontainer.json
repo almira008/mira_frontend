@@ -1,0 +1,13 @@
+{
+    "name": "Blog Frontend",
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "blog_frontend",
+    "workspaceFolder": "/workspace",
+    "overrideCommand": true,
+    "postCreateCommand": "git config --global --add safe.directory ${containerWorkspaceFolder}",
+
+    "forwardPorts": [
+        3000
+    ],
+    "remoteUser": "root"
+}
